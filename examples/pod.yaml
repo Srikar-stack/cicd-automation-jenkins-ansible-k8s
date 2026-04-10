@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: web-app
+  labels:
+    app: edshopper
+spec:
+  containers:
+    - name: web-app
+      image: srikar103/dpt13-httpd:1.0
